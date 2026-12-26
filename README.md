@@ -6,6 +6,8 @@
 
 - 🔭 BSc in **Global ICT** at [Hanoi University of Science and Technology](https://www.facebook.com/dhbkhanoi/)
 
+- 🔭 Currently a System Engineer at [Viettel IDC](https://viettelidc.com.vn/)
+
 <!-- - 🔭 Research Assistant at [Intelligent Communication Networks Lab](https://bkai.ai/research/intelligent-communication-networks/), [International Research Center for Artificial Intelligence BKAI](https://bkai.ai) -->
 
 <!-- - ❤️ Currently learning about: Data Science and Communication Networks -->
